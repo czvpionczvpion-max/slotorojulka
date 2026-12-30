@@ -338,6 +338,56 @@ button {
   -webkit-text-fill-color: transparent;
 }
 
+.verify {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: min(100%, 520px);
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  border-radius: 20px;
+  text-align: left;
+  background: rgba(240, 196, 25, 0.12);
+  border: 1px solid rgba(255, 224, 140, 0.62);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 0 28px rgba(240, 196, 25, 0.18);
+}
+
+.verify-icons {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+
+.verify-icons span {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  color: #1a1200;
+  background: linear-gradient(180deg, #fff56a 0%, var(--cta) 100%);
+}
+
+.verify strong {
+  display: block;
+  color: #ffe066;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.verify p {
+  margin: 4px 0 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  hyphens: none;
+}
+
 .kicker {
   display: inline-flex;
   align-items: center;
@@ -721,6 +771,10 @@ button {
 
   .hero {
     padding: 48px 16px 16px;
+  }
+
+  .verify {
+    width: 100%;
   }
 
   .banner {
